@@ -9,4 +9,4 @@ resources:
 
 images:
   - name: ghcr.io/blanc-project/ru-study-app # not live until the source repo actually transfers there
-    newTag: 9881749d0977379faaa06d48f2d70f6b8f559876
+    newTag: 7a2b7b55de937e691885800e4bb17bf8b2b92b5c
